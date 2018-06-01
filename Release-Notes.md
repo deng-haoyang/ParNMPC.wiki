@@ -7,4 +7,4 @@
 * Easier to use
 
 ## Beta2.0 
-* first version of ParNMPC
+* First version of ParNMPC
